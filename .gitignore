@@ -63,3 +63,6 @@ target/
 .python-version
 
 .idea/
+
+# Odoo credentials
+app/odoo_config.py
