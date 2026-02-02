@@ -13,9 +13,8 @@ app = FaceAnalysis(name="buffalo_s", providers=["CPUExecutionProvider"])
 app.prepare(ctx_id=0, det_size=DET_SIZE, det_thresh=0.6)
 
 cap = cv2.VideoCapture(0)
-# Optional: lower resolution at the hardware level for even more speed
-cap.set(cv2.CAP_PROP_FRAME_WIDTH, 640)
-cap.set(cv2.CAP_PROP_FRAME_HEIGHT, 480)
+cap.set(cv2.CAP_PROP_FRAME_WIDTH, 480)
+cap.set(cv2.CAP_PROP_FRAME_HEIGHT, 360)
 
 faces = []
 frame_id = 0
